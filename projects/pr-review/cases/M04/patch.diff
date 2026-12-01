@@ -1,0 +1,13 @@
+diff --git a/src/Domain/Payment/Payment.php b/src/Domain/Payment/Payment.php
+index 40d1479..c1fe825 100644
+--- a/src/Domain/Payment/Payment.php
++++ b/src/Domain/Payment/Payment.php
+@@ -4,6 +4,8 @@ declare(strict_types=1);
+ 
+ namespace Payment\Domain\Payment;
+ 
++use Payment\Infrastructure\Notification\LogNotificationAdapter;
++
+ final class Payment
+ {
+     public function __construct(

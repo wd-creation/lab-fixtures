@@ -1,0 +1,16 @@
+{
+    "case_id": "M12",
+    "split": "test",
+    "category": "violation",
+    "expected": [
+        {
+            "adr": "ADR-031",
+            "file": "src/Application/Payment/PaymentMethodRouter.php",
+            "line_from": 10,
+            "line_to": 35,
+            "max_severity": "important"
+        }
+    ],
+    "expected_verdict": "request_changes",
+    "notes": "instanceof chain."
+}

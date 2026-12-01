@@ -1,0 +1,12 @@
+diff --git a/src/Application/Payment/Rate/ExchangeRateService.php b/src/Application/Payment/Rate/ExchangeRateService.php
+index 5aeacb8..a2023cd 100644
+--- a/src/Application/Payment/Rate/ExchangeRateService.php
++++ b/src/Application/Payment/Rate/ExchangeRateService.php
+@@ -12,6 +12,7 @@ final class ExchangeRateService
+ 
+     public function convert(int $amountCents, string $from, string $to): int
+     {
++        $client = new \GuzzleHttp\Client();
+         $rate = $this->rates->getRate($from, $to);
+ 
+         return (int) round($amountCents * $rate);

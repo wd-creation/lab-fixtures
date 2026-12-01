@@ -1,0 +1,16 @@
+{
+    "case_id": "M03",
+    "split": "dev",
+    "category": "violation",
+    "expected": [
+        {
+            "adr": "ADR-020",
+            "file": "src/Domain/Payment/Payment.php",
+            "line_from": 1,
+            "line_to": 12,
+            "max_severity": "bloquant"
+        }
+    ],
+    "expected_verdict": "request_changes",
+    "notes": "Doctrine use in Domain entity."
+}

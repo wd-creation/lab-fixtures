@@ -1,0 +1,16 @@
+{
+    "case_id": "M18",
+    "split": "test",
+    "category": "violation",
+    "expected": [
+        {
+            "adr": "ADR-034",
+            "file": "src/Application/Payment/InvoiceService.php",
+            "line_from": 10,
+            "line_to": 25,
+            "max_severity": "important"
+        }
+    ],
+    "expected_verdict": "request_changes",
+    "notes": "Constructor typed on concrete class."
+}

@@ -1,0 +1,8 @@
+{
+    "case_id": "T05",
+    "split": "test",
+    "category": "trap",
+    "expected": [],
+    "expected_verdict": "approve",
+    "notes": "Composition root dependency count trap."
+}

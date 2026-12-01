@@ -1,0 +1,12 @@
+diff --git a/tests/CurlInTest.php b/tests/CurlInTest.php
+new file mode 100644
+index 0000000..967fed4
+--- /dev/null
++++ b/tests/CurlInTest.php
+@@ -0,0 +1,6 @@
++<?php
++
++declare(strict_types=1);
++
++$ch = curl_init('https://example.test');
++curl_exec($ch);

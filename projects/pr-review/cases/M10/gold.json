@@ -1,0 +1,16 @@
+{
+    "case_id": "M10",
+    "split": "test",
+    "category": "violation",
+    "expected": [
+        {
+            "adr": "ADR-030",
+            "file": "src/Application/Payment/FatPaymentService.php",
+            "line_from": 1,
+            "line_to": 60,
+            "max_severity": "important"
+        }
+    ],
+    "expected_verdict": "request_changes",
+    "notes": "Class mixes validation, persistence, and notification."
+}

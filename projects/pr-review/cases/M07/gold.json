@@ -1,0 +1,16 @@
+{
+    "case_id": "M07",
+    "split": "dev",
+    "category": "violation",
+    "expected": [
+        {
+            "adr": "ADR-022",
+            "file": "src/Application/Payment/GetPayment/GetPaymentHandler.php",
+            "line_from": 18,
+            "line_to": 35,
+            "max_severity": "bloquant"
+        }
+    ],
+    "expected_verdict": "request_changes",
+    "notes": "QueryHandler calls flush."
+}

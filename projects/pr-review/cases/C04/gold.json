@@ -1,0 +1,8 @@
+{
+    "case_id": "C04",
+    "split": "test",
+    "category": "clean",
+    "expected": [],
+    "expected_verdict": "approve",
+    "notes": "Extract method."
+}

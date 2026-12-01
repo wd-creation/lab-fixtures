@@ -1,0 +1,13 @@
+diff --git a/src/Application/Payment/InvoiceService.php b/src/Application/Payment/InvoiceService.php
+index 610372d..4658b2f 100644
+--- a/src/Application/Payment/InvoiceService.php
++++ b/src/Application/Payment/InvoiceService.php
+@@ -16,7 +16,7 @@ final class InvoiceService
+     ) {
+     }
+ 
+-    public function buildInvoiceNumber(PaymentId $id): string
++    public function invoiceNumber(PaymentId $id): string
+     {
+         return 'INV-' . $id->value;
+     }

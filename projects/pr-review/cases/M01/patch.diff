@@ -1,0 +1,17 @@
+diff --git a/src/Infrastructure/Payment/RateClient.php b/src/Infrastructure/Payment/RateClient.php
+index a816766..9936f27 100644
+--- a/src/Infrastructure/Payment/RateClient.php
++++ b/src/Infrastructure/Payment/RateClient.php
+@@ -22,7 +22,11 @@ final class RateClient implements ExchangeRateProvider
+             'GET',
+             sprintf('https://rates.test/v1?from=%s&to=%s', rawurlencode($from), rawurlencode($to)),
+         );
+-        $response = $this->http->sendRequest($request);
++        $ch = curl_init((string) $request->getUri());
++        curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
++        $body = (string) curl_exec($ch);
++        curl_close($ch);
++        $response = null;
+         $body = (string) $response->getBody();
+         $data = json_decode($body, true);
+ 

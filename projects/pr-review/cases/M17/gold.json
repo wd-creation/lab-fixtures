@@ -1,0 +1,16 @@
+{
+    "case_id": "M17",
+    "split": "dev",
+    "category": "violation",
+    "expected": [
+        {
+            "adr": "ADR-034",
+            "file": "src/Application/Payment/InvoiceService.php",
+            "line_from": 15,
+            "line_to": 35,
+            "max_severity": "important"
+        }
+    ],
+    "expected_verdict": "request_changes",
+    "notes": "new SmtpMailer in Application service."
+}

@@ -1,0 +1,25 @@
+diff --git a/src/Application/Payment/PaymentMethodRouter.php b/src/Application/Payment/PaymentMethodRouter.php
+index c4dee84..6c4361b 100644
+--- a/src/Application/Payment/PaymentMethodRouter.php
++++ b/src/Application/Payment/PaymentMethodRouter.php
+@@ -10,10 +10,13 @@ final class PaymentMethodRouter
+ {
+     public function gatewayFor(PaymentMethod $method): string
+     {
+-        return match ($method) {
+-            PaymentMethod::Card => 'card-gateway',
+-            PaymentMethod::Sepa => 'sepa-gateway',
+-            PaymentMethod::Wallet => 'wallet-gateway',
+-        };
++        if ($method === PaymentMethod::Card) {
++            return 'card';
++        } elseif ($method === PaymentMethod::Sepa) {
++            return 'sepa';
++        } elseif ($method === PaymentMethod::Wallet) {
++            return 'wallet';
++        }
++        return 'unknown';
+     }
+-}
+\ No newline at end of file
++}

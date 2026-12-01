@@ -1,0 +1,32 @@
+diff --git a/src/Application/Payment/FatPaymentService.php b/src/Application/Payment/FatPaymentService.php
+new file mode 100644
+index 0000000..42a3060
+--- /dev/null
++++ b/src/Application/Payment/FatPaymentService.php
+@@ -0,0 +1,26 @@
++<?php
++
++declare(strict_types=1);
++
++namespace Payment\Application\Payment;
++
++use Payment\Domain\Payment\PaymentRepository;
++
++final class FatPaymentService
++{
++    public function __construct(private PaymentRepository $repo) {}
++
++    public function validateAndSave(array $data): void
++    {
++        if ($data['amount'] < 0) {
++            throw new \InvalidArgumentException('amount');
++        }
++        $this->repo->save(new \Payment\Domain\Payment\Payment(
++            new \Payment\Domain\Payment\PaymentId('x'),
++            new \Payment\Domain\Payment\Money(1, 'EUR'),
++            \Payment\Domain\Payment\PaymentStatus::Pending,
++            \Payment\Domain\Payment\PaymentMethod::Card,
++        ));
++        echo 'notified';
++    }
++}

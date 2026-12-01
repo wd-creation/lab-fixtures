@@ -1,0 +1,31 @@
+diff --git a/src/Application/Payment/PaymentMethodRouter.php b/src/Application/Payment/PaymentMethodRouter.php
+index c4dee84..98c4be1 100644
+--- a/src/Application/Payment/PaymentMethodRouter.php
++++ b/src/Application/Payment/PaymentMethodRouter.php
+@@ -4,16 +4,16 @@ declare(strict_types=1);
+ 
+ namespace Payment\Application\Payment;
+ 
+-use Payment\Domain\Payment\PaymentMethod;
+-
+ final class PaymentMethodRouter
+ {
+-    public function gatewayFor(PaymentMethod $method): string
++    public function gatewayFor(object $method): string
+     {
+-        return match ($method) {
+-            PaymentMethod::Card => 'card-gateway',
+-            PaymentMethod::Sepa => 'sepa-gateway',
+-            PaymentMethod::Wallet => 'wallet-gateway',
+-        };
++        if ($method instanceof \Payment\Domain\Payment\PaymentMethod) {
++            return 'a';
++        }
++        if ($method instanceof \stdClass) {
++            return 'b';
++        }
++        return 'c';
+     }
+-}
+\ No newline at end of file
++}

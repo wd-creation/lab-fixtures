@@ -1,0 +1,16 @@
+{
+    "case_id": "M08",
+    "split": "test",
+    "category": "violation",
+    "expected": [
+        {
+            "adr": "ADR-022",
+            "file": "src/Application/Payment/GetPayment/GetPaymentHandler.php",
+            "line_from": 18,
+            "line_to": 40,
+            "max_severity": "bloquant"
+        }
+    ],
+    "expected_verdict": "request_changes",
+    "notes": "QueryHandler dispatches a command."
+}

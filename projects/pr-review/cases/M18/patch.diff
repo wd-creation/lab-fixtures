@@ -1,0 +1,19 @@
+diff --git a/src/Application/Payment/InvoiceService.php b/src/Application/Payment/InvoiceService.php
+index 610372d..5d85263 100644
+--- a/src/Application/Payment/InvoiceService.php
++++ b/src/Application/Payment/InvoiceService.php
+@@ -6,12 +6,12 @@ namespace Payment\Application\Payment;
+ 
+ use Payment\Application\Payment\Rate\ExchangeRateService;
+ use Payment\Domain\Payment\PaymentId;
+-use Payment\Domain\Payment\PaymentRepository;
++use Payment\Infrastructure\Payment\PdoPaymentRepository;
+ 
+ final class InvoiceService
+ {
+     public function __construct(
+-        private PaymentRepository $payments,
++        private PdoPaymentRepository $payments,
+         private ExchangeRateService $rates,
+     ) {
+     }

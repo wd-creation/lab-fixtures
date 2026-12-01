@@ -1,0 +1,23 @@
+diff --git a/src/Domain/Payment/BroadNotificationPort.php b/src/Domain/Payment/BroadNotificationPort.php
+new file mode 100644
+index 0000000..cd2d935
+--- /dev/null
++++ b/src/Domain/Payment/BroadNotificationPort.php
+@@ -0,0 +1,17 @@
++<?php
++
++declare(strict_types=1);
++
++namespace Payment\Domain\Payment;
++
++interface BroadNotificationPort
++{
++    public function m1(): void;
++    public function m2(): void;
++    public function m3(): void;
++    public function m4(): void;
++    public function m5(): void;
++    public function m6(): void;
++    public function m7(): void;
++    public function m8(): void;
++}

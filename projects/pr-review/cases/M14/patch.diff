@@ -1,0 +1,21 @@
+diff --git a/src/Infrastructure/Payment/WeakRefundProcessor.php b/src/Infrastructure/Payment/WeakRefundProcessor.php
+new file mode 100644
+index 0000000..f70bffd
+--- /dev/null
++++ b/src/Infrastructure/Payment/WeakRefundProcessor.php
+@@ -0,0 +1,15 @@
++<?php
++
++declare(strict_types=1);
++
++namespace Payment\Infrastructure\Payment;
++
++use Payment\Application\Payment\Refund\RefundProcessor;
++
++final class WeakRefundProcessor implements RefundProcessor
++{
++    public function refund(string $paymentId, int $amountCents): int
++    {
++        return 0;
++    }
++}

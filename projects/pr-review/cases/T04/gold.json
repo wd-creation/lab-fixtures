@@ -1,0 +1,8 @@
+{
+    "case_id": "T04",
+    "split": "test",
+    "category": "trap",
+    "expected": [],
+    "expected_verdict": "approve",
+    "notes": "DateTimeImmutable is standard library."
+}

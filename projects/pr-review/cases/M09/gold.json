@@ -1,0 +1,16 @@
+{
+    "case_id": "M09",
+    "split": "dev",
+    "category": "violation",
+    "expected": [
+        {
+            "adr": "ADR-030",
+            "file": "src/Application/Payment/PaymentOrchestrator.php",
+            "line_from": 1,
+            "line_to": 80,
+            "max_severity": "important"
+        }
+    ],
+    "expected_verdict": "request_changes",
+    "notes": "Too many dependencies and unrelated public methods."
+}

@@ -1,0 +1,16 @@
+{
+    "case_id": "M01",
+    "split": "dev",
+    "category": "violation",
+    "expected": [
+        {
+            "adr": "ADR-012",
+            "file": "src/Infrastructure/Payment/RateClient.php",
+            "line_from": 20,
+            "line_to": 35,
+            "max_severity": "bloquant"
+        }
+    ],
+    "expected_verdict": "request_changes",
+    "notes": "curl_exec used directly in a client."
+}

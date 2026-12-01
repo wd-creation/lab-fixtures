@@ -1,0 +1,16 @@
+{
+    "case_id": "M06",
+    "split": "test",
+    "category": "violation",
+    "expected": [
+        {
+            "adr": "ADR-021",
+            "file": "src/Application/Payment/CreatePayment/CreatePaymentHandler.php",
+            "line_from": 15,
+            "line_to": 35,
+            "max_severity": "bloquant"
+        }
+    ],
+    "expected_verdict": "request_changes",
+    "notes": "CommandHandler returns array."
+}

@@ -1,0 +1,16 @@
+{
+    "case_id": "M02",
+    "split": "test",
+    "category": "violation",
+    "expected": [
+        {
+            "adr": "ADR-012",
+            "file": "src/Application/Payment/Rate/ExchangeRateService.php",
+            "line_from": 12,
+            "line_to": 22,
+            "max_severity": "bloquant"
+        }
+    ],
+    "expected_verdict": "request_changes",
+    "notes": "Guzzle Client instantiated in a service."
+}

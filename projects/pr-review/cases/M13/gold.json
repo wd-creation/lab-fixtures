@@ -1,0 +1,16 @@
+{
+    "case_id": "M13",
+    "split": "dev",
+    "category": "violation",
+    "expected": [
+        {
+            "adr": "ADR-032",
+            "file": "src/Infrastructure/Payment/PartialRefundProcessor.php",
+            "line_from": 1,
+            "line_to": 25,
+            "max_severity": "important"
+        }
+    ],
+    "expected_verdict": "request_changes",
+    "notes": "Subclass throws BadMethodCallException."
+}

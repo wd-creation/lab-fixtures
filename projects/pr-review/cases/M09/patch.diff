@@ -1,0 +1,30 @@
+diff --git a/src/Application/Payment/PaymentOrchestrator.php b/src/Application/Payment/PaymentOrchestrator.php
+index d2007a2..fc3b668 100644
+--- a/src/Application/Payment/PaymentOrchestrator.php
++++ b/src/Application/Payment/PaymentOrchestrator.php
+@@ -7,20 +7,20 @@ namespace Payment\Application\Payment;
+ use Payment\Application\Payment\CreatePayment\CreatePaymentCommand;
+ use Payment\Application\Payment\CreatePayment\CreatePaymentHandler;
+ use Payment\Domain\Payment\PaymentId;
+-use Payment\Domain\Payment\PaymentRepository;
+ 
+ final class PaymentOrchestrator
+ {
+     public function __construct(
++        private object $d1, private object $d2, private object $d3, private object $d4, private object $d5, private object $d6, private object $d7, private object $d8,
+         private CreatePaymentHandler $create,
+-        private PaymentRepository $payments,
+     ) {
+     }
+ 
+     public function createAndRemember(CreatePaymentCommand $command): PaymentId
+     {
+         ($this->create)($command);
+-
+         return new PaymentId($command->paymentId);
+     }
+-}
+\ No newline at end of file
++
++    public function sendNewsletter(): void {}
++}

@@ -1,0 +1,25 @@
+diff --git a/src/Infrastructure/Notification/EmptyNotificationAdapter.php b/src/Infrastructure/Notification/EmptyNotificationAdapter.php
+new file mode 100644
+index 0000000..6576621
+--- /dev/null
++++ b/src/Infrastructure/Notification/EmptyNotificationAdapter.php
+@@ -0,0 +1,19 @@
++<?php
++
++declare(strict_types=1);
++
++namespace Payment\Infrastructure\Notification;
++
++use Payment\Domain\Payment\BroadNotificationPort;
++
++final class EmptyNotificationAdapter implements BroadNotificationPort
++{
++    public function m1(): void {}
++    public function m2(): void {}
++    public function m3(): void {}
++    public function m4(): void {}
++    public function m5(): void {}
++    public function m6(): void {}
++    public function m7(): void {}
++    public function m8(): void {}
++}

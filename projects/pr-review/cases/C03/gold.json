@@ -1,0 +1,8 @@
+{
+    "case_id": "C03",
+    "split": "dev",
+    "category": "clean",
+    "expected": [],
+    "expected_verdict": "approve",
+    "notes": "Test added."
+}

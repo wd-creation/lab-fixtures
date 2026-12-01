@@ -1,0 +1,11 @@
+diff --git a/README.md b/README.md
+index daf31a4..b92f0e4 100644
+--- a/README.md
++++ b/README.md
+@@ -1,3 +1,4 @@
+ # Payment lab fixture
+ 
+-Synthetic DDD payment sample. No employer code. Compliant with `lab/agent/adr.md`.
+\ No newline at end of file
++Synthetic DDD payment sample. No employer code. Compliant with `lab/agent/adr.md`.
++Config note.

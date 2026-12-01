@@ -1,0 +1,13 @@
+diff --git a/src/Application/Payment/Factory/PaymentMethodFactory.php b/src/Application/Payment/Factory/PaymentMethodFactory.php
+index e45611d..b95e7b7 100644
+--- a/src/Application/Payment/Factory/PaymentMethodFactory.php
++++ b/src/Application/Payment/Factory/PaymentMethodFactory.php
+@@ -8,7 +8,7 @@ use Payment\Domain\Payment\PaymentMethod;
+ 
+ final class PaymentMethodFactory
+ {
+-    public function fromCode(string $code): PaymentMethod
++    public function fromStableCode(string $code): PaymentMethod
+     {
+         return match ($code) {
+             'card' => PaymentMethod::Card,

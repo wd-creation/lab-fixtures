@@ -1,0 +1,16 @@
+{
+    "case_id": "M15",
+    "split": "dev",
+    "category": "violation",
+    "expected": [
+        {
+            "adr": "ADR-033",
+            "file": "src/Domain/Payment/BroadNotificationPort.php",
+            "line_from": 1,
+            "line_to": 30,
+            "max_severity": "important"
+        }
+    ],
+    "expected_verdict": "request_changes",
+    "notes": "Interface with 8 methods."
+}

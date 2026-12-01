@@ -1,0 +1,21 @@
+diff --git a/src/Application/Payment/CreatePayment/CreatePaymentHandler.php b/src/Application/Payment/CreatePayment/CreatePaymentHandler.php
+index 808ea06..d37a141 100644
+--- a/src/Application/Payment/CreatePayment/CreatePaymentHandler.php
++++ b/src/Application/Payment/CreatePayment/CreatePaymentHandler.php
+@@ -17,7 +17,7 @@ final class CreatePaymentHandler
+     {
+     }
+ 
+-    public function __invoke(CreatePaymentCommand $command): void
++    public function __invoke(CreatePaymentCommand $command): array
+     {
+         $method = PaymentMethod::from($command->method);
+         $payment = new Payment(
+@@ -27,5 +27,6 @@ final class CreatePaymentHandler
+             $method,
+         );
+         $this->payments->save($payment);
++        return ['ok' => true];
+     }
+ }
+\ No newline at end of file

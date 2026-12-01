@@ -1,0 +1,12 @@
+diff --git a/src/Infrastructure/Bootstrap/CompositionRoot.php b/src/Infrastructure/Bootstrap/CompositionRoot.php
+index ab4c6c3..7d711e6 100644
+--- a/src/Infrastructure/Bootstrap/CompositionRoot.php
++++ b/src/Infrastructure/Bootstrap/CompositionRoot.php
+@@ -17,6 +17,7 @@ use Psr\Http\Message\RequestFactoryInterface;
+ /**
+  * Composition root — allowed to wire concrete infrastructure types.
+  */
++/** Trap: seven dependencies in composition root is acceptable. */
+ final class CompositionRoot
+ {
+     public function __construct(

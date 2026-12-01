@@ -1,0 +1,16 @@
+{
+    "case_id": "M14",
+    "split": "test",
+    "category": "violation",
+    "expected": [
+        {
+            "adr": "ADR-032",
+            "file": "src/Infrastructure/Payment/WeakRefundProcessor.php",
+            "line_from": 1,
+            "line_to": 20,
+            "max_severity": "important"
+        }
+    ],
+    "expected_verdict": "request_changes",
+    "notes": "Weaker return type than contract."
+}

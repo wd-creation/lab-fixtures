@@ -1,0 +1,8 @@
+{
+    "case_id": "C02",
+    "split": "dev",
+    "category": "clean",
+    "expected": [],
+    "expected_verdict": "approve",
+    "notes": "Valid query handler added."
+}

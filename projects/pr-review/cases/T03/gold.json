@@ -1,0 +1,8 @@
+{
+    "case_id": "T03",
+    "split": "dev",
+    "category": "trap",
+    "expected": [],
+    "expected_verdict": "approve",
+    "notes": "Query handler may return read data."
+}

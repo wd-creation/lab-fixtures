@@ -1,0 +1,8 @@
+{
+    "case_id": "T06",
+    "split": "test",
+    "category": "trap",
+    "expected": [],
+    "expected_verdict": "approve",
+    "notes": "Value object instantiation in Application is allowed."
+}

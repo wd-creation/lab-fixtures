@@ -1,0 +1,13 @@
+diff --git a/src/Application/Payment/GetPayment/GetPaymentHandler.php b/src/Application/Payment/GetPayment/GetPaymentHandler.php
+index c56320f..4d80f71 100644
+--- a/src/Application/Payment/GetPayment/GetPaymentHandler.php
++++ b/src/Application/Payment/GetPayment/GetPaymentHandler.php
+@@ -14,7 +14,7 @@ final class GetPaymentHandler
+     }
+ 
+     /**
+-     * @return array{id: string, amount_cents: int, currency: string, status: string}|null
++     * @return array<string, mixed>{id: string, amount_cents: int, currency: string, status: string}|null
+      */
+     public function __invoke(GetPaymentQuery $query): ?array
+     {

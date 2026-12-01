@@ -1,0 +1,8 @@
+{
+    "case_id": "T01",
+    "split": "dev",
+    "category": "trap",
+    "expected": [],
+    "expected_verdict": "approve",
+    "notes": "match on closed enum in factory is allowed."
+}

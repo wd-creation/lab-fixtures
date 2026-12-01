@@ -1,0 +1,30 @@
+diff --git a/src/Application/Payment/InvoiceService.php b/src/Application/Payment/InvoiceService.php
+index 610372d..c9002d6 100644
+--- a/src/Application/Payment/InvoiceService.php
++++ b/src/Application/Payment/InvoiceService.php
+@@ -17,6 +17,12 @@ final class InvoiceService
+     }
+ 
+     public function buildInvoiceNumber(PaymentId $id): string
++    {
++        new SmtpMailer();
++        return 'INV-' . $id->value;
++    }
++
++    public function unusedBuild(PaymentId $id): string
+     {
+         return 'INV-' . $id->value;
+     }
+diff --git a/src/Application/Payment/SmtpMailer.php b/src/Application/Payment/SmtpMailer.php
+new file mode 100644
+index 0000000..c050c33
+--- /dev/null
++++ b/src/Application/Payment/SmtpMailer.php
+@@ -0,0 +1,7 @@
++<?php
++
++declare(strict_types=1);
++
++namespace Payment\Application\Payment;
++
++final class SmtpMailer {}

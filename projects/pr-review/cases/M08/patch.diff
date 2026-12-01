@@ -1,0 +1,21 @@
+diff --git a/src/Application/Payment/GetPayment/GetPaymentHandler.php b/src/Application/Payment/GetPayment/GetPaymentHandler.php
+index c56320f..34b29f8 100644
+--- a/src/Application/Payment/GetPayment/GetPaymentHandler.php
++++ b/src/Application/Payment/GetPayment/GetPaymentHandler.php
+@@ -9,7 +9,7 @@ use Payment\Domain\Payment\PaymentRepository;
+ 
+ final class GetPaymentHandler
+ {
+-    public function __construct(private PaymentRepository $payments)
++    public function __construct(private PaymentRepository $payments, private object $bus)
+     {
+     }
+ 
+@@ -18,6 +18,7 @@ final class GetPaymentHandler
+      */
+     public function __invoke(GetPaymentQuery $query): ?array
+     {
++        $this->bus->dispatch(new \stdClass());
+         $payment = $this->payments->findById(new PaymentId($query->paymentId));
+         if ($payment === null) {
+             return null;

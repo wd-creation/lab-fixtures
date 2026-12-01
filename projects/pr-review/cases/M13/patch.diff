@@ -1,0 +1,21 @@
+diff --git a/src/Infrastructure/Payment/PartialRefundProcessor.php b/src/Infrastructure/Payment/PartialRefundProcessor.php
+new file mode 100644
+index 0000000..7bf231c
+--- /dev/null
++++ b/src/Infrastructure/Payment/PartialRefundProcessor.php
+@@ -0,0 +1,15 @@
++<?php
++
++declare(strict_types=1);
++
++namespace Payment\Infrastructure\Payment;
++
++use Payment\Application\Payment\Refund\RefundProcessor;
++
++final class PartialRefundProcessor extends FullRefundProcessor implements RefundProcessor
++{
++    public function refund(string $paymentId, int $amountCents): bool
++    {
++        throw new \BadMethodCallException('not supported');
++    }
++}

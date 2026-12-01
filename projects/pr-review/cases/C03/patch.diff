@@ -1,0 +1,18 @@
+diff --git a/tests/CreatePaymentTest.php b/tests/CreatePaymentTest.php
+new file mode 100644
+index 0000000..3399fa7
+--- /dev/null
++++ b/tests/CreatePaymentTest.php
+@@ -0,0 +1,12 @@
++<?php
++
++declare(strict_types=1);
++
++namespace Payment\Tests;
++
++use PHPUnit\Framework\TestCase;
++
++final class CreatePaymentTest extends TestCase
++{
++    public function testIt(): void { self::assertTrue(true); }
++}

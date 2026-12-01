@@ -1,0 +1,37 @@
+diff --git a/src/Application/Payment/ListPayments/ListPaymentsHandler.php b/src/Application/Payment/ListPayments/ListPaymentsHandler.php
+new file mode 100644
+index 0000000..16f1e8c
+--- /dev/null
++++ b/src/Application/Payment/ListPayments/ListPaymentsHandler.php
+@@ -0,0 +1,18 @@
++<?php
++
++declare(strict_types=1);
++
++namespace Payment\Application\Payment\ListPayments;
++
++use Payment\Domain\Payment\PaymentRepository;
++
++final class ListPaymentsHandler
++{
++    public function __construct(private PaymentRepository $payments) {}
++
++    /** @return list<array<string, mixed>> */
++    public function __invoke(ListPaymentsQuery $query): array
++    {
++        return [];
++    }
++}
+diff --git a/src/Application/Payment/ListPayments/ListPaymentsQuery.php b/src/Application/Payment/ListPayments/ListPaymentsQuery.php
+new file mode 100644
+index 0000000..30e4942
+--- /dev/null
++++ b/src/Application/Payment/ListPayments/ListPaymentsQuery.php
+@@ -0,0 +1,7 @@
++<?php
++
++declare(strict_types=1);
++
++namespace Payment\Application\Payment\ListPayments;
++
++final readonly class ListPaymentsQuery {}
